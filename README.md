@@ -109,3 +109,5 @@ non-root 계정으로 실행되며, `uvicorn`이 `--host 0.0.0.0`으로 바인�
 
 - `app/services/replicate_service.py`는 현재 사용되지 않는 레거시 코드입니다(이미지 생성이 Gemini 2.5 Flash Image로 전환됨).
 - `logs/ai_perf.log`와 uvicorn 콘솔 로그를 통해 요청별 처리 시간과 실제 요청/응답 내용을 확인할 수 있습니다.
+
+CI/CD 테스트
